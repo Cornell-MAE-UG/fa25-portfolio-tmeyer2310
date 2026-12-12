@@ -1,6 +1,6 @@
 ---
 layout: project
-title: Ethics in Safety-Critical Systems: Constraints and Prevention in the 737 MAX Program
+title: Ethics in Safety-Critical Systems
 description: Ethics and the Boeing 737 Crash Events
 technologies: []
 image: /assets/images/plane.jpg
