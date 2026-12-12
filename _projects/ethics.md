@@ -1,7 +1,7 @@
 ---
 layout: project
-title: Ethics in Safety-Critical Systems
-description: Ethics and the Boeing 737 Crash Events
+title: Ethics and the Boeing 737 Crash Events
+description: text
 technologies: []
 image: /assets/images/plane.jpg
 ---
