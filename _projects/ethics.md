@@ -1,12 +1,10 @@
 ---
 layout: project
-title: Ethics Report
+title: Ethics in Safety-Critical Systems: Constraints and Prevention in the 737 MAX Program
 description: Ethics and the Boeing 737 Crash Events
 technologies: []
 image: /assets/images/plane.jpg
 ---
-
-Ethics in Safety-Critical Systems: Constraints and Prevention in the 737 MAX Program
 
 The crashes of Lion Air Flight 610 in October 2018 and Ethiopian Airlines Flight 302 in March 2019 which resulted in the loss of 346 lives highlighted serious deficiencies in the way aircraft manufacturers assess the design of derivative aircraft [1]. The 737 MAX was certified as the 12th derivative of the original 1967 737 under the FAA's Changed Product Rule. It featured larger engines mounted further forward on the wing which changed the aircraft's pitch stability in certain flight regimes [1]. To maintain the same handling characteristics as the previous 737s without the need for costly simulator retraining, Boeing introduced the Maneuvering Characteristics Augmentation System (MCAS). MCAS would take software authority to apply repeated nose down horizontal stabiliser trim based on input from a single angle of attack (AoA) sensor [1]. In its risk assessment Boeing assumed that the flight crew would immediately recognise an uncommanded trim and would carry out the standard runaway stabiliser checklist [2]. The NTSB subsequently found that this assumption did not take into account the effect of the stick shaker warnings being on at the same time as the airspeeds disagreeing and the column being heavy which would all overwhelm the pilot and prevent them from being able to quickly diagnose the situation [2].
 
