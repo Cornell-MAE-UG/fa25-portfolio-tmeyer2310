@@ -1,9 +1,9 @@
 ---
 layout: project
-title: Ethics and the Boeing 737 Crash
+title: Wind Turbine Design Project
 description: text
-technologies: []
-image: /assets/images/plane.jpg
+technologies: [Fusion 360, Python, ANSYS CFD]
+image: /assets/images/radiuspic.png
 ---
 
 text here
